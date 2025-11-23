@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Movies</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #000;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        body.dark {
+            background: #121212;
+            color: #e0e0e0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        header button {
+            background: #fff;
+            color: #333;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        header button:hover { opacity: 0.8; }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background: #fff;
+            border-radius: 8px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        body.dark section { background: #1c1c1c; }
+
+        /* Link-button style */
+        .link-button {
+            display: inline-block;
+            padding: 10px 14px;
+            background: #0066cc;
+            color: #fff !important;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 6px 0;
+            font-size: 16px;
+        }
+
+        .link-button:hover { opacity: 0.9; }
+
+        body.dark .link-button {
+            background: #4ea3ff;
+            color: #000 !important;
+        }
+
+
+        /* Search Bar */
+        #searchBar {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        body.dark #searchBar {
+            background: #333;
+            color: #fff;
+            border-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Unblocked TV Shows</h1>
+    <button onclick="toggleDarkMode()">Dark Mode</button>
+</header>
+
+<ul id="linkList">
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/11W6C-Jqv9iQVasqjfiaYz77puax1UTjH"
+           target="_blank" rel="noopener noreferrer">
+           Family Guy
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1tXo2krTMvXr-ATSqthy55PUpRRIu1HRr"
+           target="_blank" rel="noopener noreferrer">
+           The Simpsons
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1EvDzzcMmYt8Wol75Ip5PtEfu78USEHH-?usp=share_link"
+           target="_blank" rel="noopener noreferrer">
+           South Park
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1OwoKydzUQUUp6n-Nh7CCAQXGLfchU8Ta"
+           target="_blank" rel="noopener noreferrer">
+           Adventure Time
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1BIKwvUvUCx8lHm3mwhVRV22hCcMau9ws"
+           target="_blank" rel="noopener noreferrer">
+           Tom & Jerry
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1DdwOFAilBai2kDZVmRDCoNkqxTu6_E_5"
+           target="_blank" rel="noopener noreferrer">
+           Steven Universe
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1ySajy4O8tRbVd_vlGCk9uyMxYHFUH-Hy"
+           target="_blank" rel="noopener noreferrer">
+           Rick & Morty
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1QpqcZWVMlzIru0g8xf5olhMeY75YKJkk"
+           target="_blank" rel="noopener noreferrer">
+           Spongebob Squarepants
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1vDYQQUT_BEMS779FI2rfC-FnkoUG3g4Y"
+           target="_blank" rel="noopener noreferrer">
+           Blue's Clues
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/1fU-FrVZ12bAZYxtxrofKkEQg2kMrIjm3"
+           target="_blank" rel="noopener noreferrer">
+           Gravity Falls
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/u/0/folders/15GtJc8NKaGoZyPoRXcJjTs6ZSQfKJ-xb"
+           target="_blank" rel="noopener noreferrer">
+           Lego Ninjago Masters of Spinjitzu
+        </a>
+    </li>
+
+    <li>
+        <a class="link-button"
+           href="https://drive.google.com/drive/folders/15ZJ0tbruEwiRxhbue3Oria_l0i-P197a"
+           target="_blank" rel="noopener noreferrer">
+           Squid Game Season 3
+        </a>
+    </li>
+</ul>
+</section>
+
+<script>
+    // Dark Mode Toggle
+    function toggleDarkMode() {
+        document.body.classList.toggle("dark");
+    }
+
+    // Search Filter Function
+    function searchLinks() {
+        const input = document.getElementById("searchBar").value.toLowerCase();
+        const items = document.querySelectorAll("#linkList li");
+
+        items.forEach(li => {
+            const text = li.innerText.toLowerCase();
+            li.style.display = text.includes(input) ? "" : "none";
+        });
+    }
+</script>
+
+</body>
+</html>
